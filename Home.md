@@ -1,4 +1,4 @@
-* Abstraction
+* [Abstraction](./Abstraction)
 * Attributes / Properties
 * Class
 * Class Variable
