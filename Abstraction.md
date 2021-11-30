@@ -1,1 +1,1 @@
-werg
+Abstraction is the concept of hiding all the unnecessary details from users. This means the user shouldn't think about the implementation of a method, but just trust that it will work.
