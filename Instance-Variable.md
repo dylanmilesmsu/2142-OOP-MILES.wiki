@@ -2,9 +2,11 @@ An instance variable is a variable declared within a class that isn't static. Ev
 
 source: me lol
 example:
-```class criticals {
+```
+class criticals {
 //THESE ARE INSTANCE VARIABLES
 //REALLY ANYTHING IN HERE THAT DOESN'T SAY "STATIC" IS
 int waitALittleBit;
 bool bounce;
  };
+```
