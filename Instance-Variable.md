@@ -7,4 +7,4 @@ example:
 //REALLY ANYTHING IN HERE THAT DOESN'T SAY "STATIC" IS
 int waitALittleBit;
 bool bounce;
- };```
+ };
