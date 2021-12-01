@@ -1,0 +1,2 @@
+Composition is the idea of using smaller building blocks to create larger structures or classes. For example, a car is composed of 4 wheels, a steering wheel, an engine, brakes, etc.
+source: https://www.learncpp.com/cpp-tutorial/composition/
