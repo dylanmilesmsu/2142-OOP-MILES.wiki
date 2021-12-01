@@ -1,0 +1,1 @@
+Function overloading is a process where you can have different implementations of the same functions depending on what parameters are supplied to the function. You can do something similar to operators, as operators are implemented as functions. 
