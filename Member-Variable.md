@@ -1,0 +1,1 @@
+A Member variable is any variable inside of a class. It can either be an [instance variable](./Instance-Variable) or a [Class Variable](./Class-Variable)
