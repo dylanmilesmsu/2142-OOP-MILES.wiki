@@ -1,0 +1,2 @@
+The C++ friend keyword is used in a class definition to allow a class, structure, or function that is not a member of that class or structure access to `private` access level.
+source: https://docs.microsoft.com/en-us/cpp/cpp/friend-cpp?view=msvc-170
