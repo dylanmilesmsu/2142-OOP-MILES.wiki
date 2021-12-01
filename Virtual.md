@@ -1,0 +1,2 @@
+The virtual keyword is added to a function in order to signal that child classes may override that function. A virtual base class also helps prevent the same base class from being inherited more than once, in order to prevent ambiguity as seen in the diamond problem. 
+source: https://docs.microsoft.com/en-us/cpp/cpp/virtual-cpp?view=msvc-170
