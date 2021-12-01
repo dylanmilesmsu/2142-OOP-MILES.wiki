@@ -1,0 +1,1 @@
+Static variables are also known as [Class Variables](./Class-variables) see that link for more information. Put simply, this keyword allows a data type to be created as soon as the program starts, and all instances of a class can access this one central "static" data member. 
