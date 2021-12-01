@@ -1,0 +1,2 @@
+Polymorphism is one of the big general ideas of OOP. It encompasses things like function overloading, virtual functions with base class pointers, and overriding function. Polymorphism can happen at compile or runtime in C++, and this is also known as static or dynamic polymorphism. The actual definition of polymorphsim is "many forms" which makes sense when considering how base classes are turned into tons of child classes
+
